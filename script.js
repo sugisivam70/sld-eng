@@ -1,6 +1,6 @@
-/* ===== SRI RADHAI INDUSTRIES — v3 SCRIPT =====
-   Parallax | Scroll-Triggered Animations | Counters
-   ================================================= */
+/* ===== SLD ENGINEERING — INTERACTIVE SCRIPT =====
+   Parallax | Scroll-Triggered Animations | Hero Media | Lightbox
+   =============================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
 
@@ -339,5 +339,178 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     });
+
+    // ───── Hero Shopfloor Image Sliders ─────
+    const mobileSlider = document.getElementById('heroMobileSlider');
+    const desktopSlider = document.getElementById('heroDesktopSlider');
+    const sliderSets = [
+        mobileSlider && Array.from(mobileSlider.querySelectorAll('.hero-mobile-slide')),
+        desktopSlider && Array.from(desktopSlider.querySelectorAll('.hero-desktop-slide'))
+    ].filter(Boolean);
+    if (sliderSets.length) {
+        const slideCount = sliderSets[0].length;
+        const dots = Array.from(document.querySelectorAll('.hero-slider-dot'));
+        let activeIdx = 0;
+        let sliderTimer = null;
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        const goToSlide = (idx) => {
+            if (!slideCount) return;
+            activeIdx = (idx + slideCount) % slideCount;
+            sliderSets.forEach((slides) => {
+                slides.forEach((slide, i) => slide.classList.toggle('active', i === activeIdx));
+            });
+            dots.forEach((d, i) => {
+                d.classList.toggle('active', i === activeIdx);
+                d.setAttribute('aria-pressed', i === activeIdx ? 'true' : 'false');
+            });
+        };
+
+        const startAuto = () => {
+            if (prefersReduced || slideCount < 2) return;
+            clearInterval(sliderTimer);
+            sliderTimer = setInterval(() => goToSlide(activeIdx + 1), 4500);
+        };
+
+        dots.forEach((dot, idx) => {
+            dot.addEventListener('click', () => {
+                goToSlide(idx);
+                startAuto();
+            });
+        });
+
+        const heroEl = document.getElementById('hero');
+        if (heroEl) {
+            let touchStartX = 0;
+            heroEl.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].clientX;
+            }, { passive: true });
+            heroEl.addEventListener('touchend', (e) => {
+                if (window.innerWidth > 767) return;
+                const dx = e.changedTouches[0].clientX - touchStartX;
+                if (Math.abs(dx) > 40) {
+                    goToSlide(dx < 0 ? activeIdx + 1 : activeIdx - 1);
+                    startAuto();
+                }
+            }, { passive: true });
+        }
+
+        startAuto();
+    }
+
+    // ───── Expandable Facility Archive Toggle ─────
+    document.querySelectorAll('.editorial-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const targetId = btn.getAttribute('data-target');
+            const panel = document.getElementById(targetId);
+            if (!panel) return;
+            const isCollapsed = panel.classList.contains('collapsed');
+            panel.classList.toggle('collapsed', !isCollapsed);
+            btn.setAttribute('aria-expanded', isCollapsed ? 'true' : 'false');
+            btn.textContent = isCollapsed
+                ? (btn.dataset.labelLess || 'Show Fewer Facility Photos')
+                : (btn.dataset.labelMore || 'Explore All Facility Photographs');
+        });
+    });
+
+    // ───── Component Category Filter (Services Page) ─────
+    const filterButtons = document.querySelectorAll('.catalog-filter-btn');
+    const catalogCards = document.querySelectorAll('[data-comp-cat]');
+    if (filterButtons.length && catalogCards.length) {
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const cat = btn.getAttribute('data-filter');
+                filterButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                catalogCards.forEach(card => {
+                    const cardCat = card.getAttribute('data-comp-cat');
+                    card.style.display = (cat === 'all' || cardCat === cat) ? '' : 'none';
+                });
+            });
+        });
+    }
+
+    // ───── Global Full-Screen Lightbox ─────
+    const triggers = Array.from(document.querySelectorAll('[data-lightbox]'));
+    if (triggers.length) {
+        const BLANK_PIXEL = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+        const modal = document.createElement('div');
+        modal.className = 'sld-lightbox';
+        modal.id = 'sldLightbox';
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.setAttribute('aria-label', 'Full-screen image preview');
+        modal.innerHTML = `
+            <button type="button" class="lightbox-close" aria-label="Close image preview">&times;</button>
+            <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">&#8249;</button>
+            <div class="lightbox-stage">
+                <img src="${BLANK_PIXEL}" alt="">
+            </div>
+            <button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">&#8250;</button>
+            <div class="lightbox-caption-box">
+                <div class="lightbox-caption-title"></div>
+                <div class="lightbox-caption-desc"></div>
+            </div>
+        `;
+        document.body.appendChild(modal);
+
+        const stage = modal.querySelector('.lightbox-stage');
+        const imgEl = stage.querySelector('img');
+        const titleEl = modal.querySelector('.lightbox-caption-title');
+        const descEl = modal.querySelector('.lightbox-caption-desc');
+        const closeBtn = modal.querySelector('.lightbox-close');
+        const prevBtn = modal.querySelector('.lightbox-prev');
+        const nextBtn = modal.querySelector('.lightbox-next');
+        let currentIndex = 0;
+
+        const openAt = (idx) => {
+            currentIndex = (idx + triggers.length) % triggers.length;
+            const el = triggers[currentIndex];
+            const src = el.getAttribute('data-lightbox');
+            const title = el.getAttribute('data-title') || '';
+            const desc = el.getAttribute('data-caption') || '';
+            const isTransparent = el.hasAttribute('data-transparent');
+
+            imgEl.src = src;
+            imgEl.alt = title || 'SLD Engineering Photograph';
+            stage.classList.toggle('is-transparent', isTransparent);
+            titleEl.textContent = title;
+            descEl.textContent = desc;
+            modal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const closeBox = () => {
+            modal.classList.remove('open');
+            document.body.style.overflow = '';
+            imgEl.src = BLANK_PIXEL;
+        };
+
+        triggers.forEach((el, idx) => {
+            el.addEventListener('click', (e) => {
+                if (e.target.closest('a')) return;
+                openAt(idx);
+            });
+            el.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openAt(idx);
+                }
+            });
+        });
+
+        closeBtn.addEventListener('click', closeBox);
+        prevBtn.addEventListener('click', () => openAt(currentIndex - 1));
+        nextBtn.addEventListener('click', () => openAt(currentIndex + 1));
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeBox();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (!modal.classList.contains('open')) return;
+            if (e.key === 'Escape') closeBox();
+            if (e.key === 'ArrowLeft') openAt(currentIndex - 1);
+            if (e.key === 'ArrowRight') openAt(currentIndex + 1);
+        });
+    }
 
 });

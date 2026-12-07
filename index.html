@@ -8,7 +8,7 @@
     </title>
     <meta
       name="description"
-      content="SLD Engineering — Manufacturers of precision components for Aerospace, Defense, Medical, Automotive, and Oil & Gas. Turnkey solutions from material sourcing to precision machining, special processes, and assembly in Peenya, Bengaluru."
+      content="SLD Engineering — Manufacturers of precision components for Aerospace, Defense, Medical, Automotive, and Oil & Gas. Turnkey solutions from material sourcing to precision machining, special processes, and assembly in Hegganahalli, Bengaluru."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -42,7 +42,7 @@
           />
         </a>
         <nav class="nav-links" id="navLinks">
-          <a href="index.html" class="nav-link active">Hoe</a>
+          <a href="index.html" class="nav-link active">Home</a>
           <div class="nav-dropdown">
             <a href="about.html" class="nav-link dropdown-toggle">About</a>
             <div class="dropdown-menu">
@@ -90,21 +90,62 @@
     <main>
       <!-- ============ HERO ============ -->
       <section id="hero" class="hero hero-split">
+        <!-- Mobile shop-floor image slider -->
+        <div
+          class="hero-mobile-slider"
+          id="heroMobileSlider"
+          aria-label="SLD Engineering CNC Shop Floor Gallery"
+        >
+          <div class="hero-mobile-track">
+            <div class="hero-mobile-slide active">
+              <img
+                src="assets/images/shopfloor/cnc-workshop-aisle-800.webp"
+                srcset="
+                  assets/images/shopfloor/cnc-workshop-aisle-800.webp   800w,
+                  assets/images/shopfloor/cnc-workshop-aisle-1440.webp 1440w
+                "
+                sizes="100vw"
+                width="1440"
+                height="1080"
+                alt="SLD Engineering Modern CNC Workshop Aisle with STM Machining Center"
+              />
+            </div>
+            <div class="hero-mobile-slide">
+              <img
+                src="assets/images/shopfloor/cnc-workshop-production-800.webp"
+                srcset="
+                  assets/images/shopfloor/cnc-workshop-production-800.webp   800w,
+                  assets/images/shopfloor/cnc-workshop-production-1440.webp 1440w
+                "
+                sizes="100vw"
+                width="1440"
+                height="1080"
+                alt="SLD Engineering Precision Machining Floor in Active Production"
+              />
+            </div>
+          </div>
+          <div class="viewport-corners" aria-hidden="true">
+            <span class="corner top-left"></span>
+            <span class="corner top-right"></span>
+            <span class="corner bottom-left"></span>
+            <span class="corner bottom-right"></span>
+          </div>
+        </div>
+
         <!-- Left Side: Typographic Content & Dot Grid -->
         <div class="hero-left">
           <div class="tech-dot-grid"></div>
           <div class="hero-left-content">
             <div class="hero-badge anim-trigger" data-anim="fade-down">
               <span class="badge-pulse"></span>
-              Aerospace & Defense Precision Manufacturing &middot; Bengaluru,
-              India
+              Aerospace &amp; Defense &middot; Hegganahalli
             </div>
             <h1
               class="hero-title anim-trigger"
               data-anim="fade-up"
               data-delay="100"
             >
-              Manufacturers of
+              <span class="hero-title-intro">Manufacturers of</span>
               <span class="hero-title-line">
                 <span class="text-gradient">Precision Components</span>
                 <svg
@@ -154,6 +195,20 @@
                 >Contact Us</a
               >
             </div>
+            <div class="hero-slider-dots" aria-label="Slide controls">
+              <button
+                type="button"
+                class="hero-slider-dot active"
+                aria-label="Shop floor view 1"
+                aria-pressed="true"
+              ></button>
+              <button
+                type="button"
+                class="hero-slider-dot"
+                aria-label="Shop floor view 2"
+                aria-pressed="false"
+              ></button>
+            </div>
           </div>
 
           <!-- Scroll Indicator -->
@@ -163,11 +218,11 @@
           </div>
         </div>
 
-        <!-- Right Side: Visual Image Frame & Hotspots -->
+        <!-- Right Side: Desktop Shopfloor Image Viewport & Hotspots -->
         <div class="hero-right">
           <div class="tech-lines-bg"></div>
 
-          <!-- Viewport Container for the Image -->
+          <!-- Viewport Container for Desktop Shopfloor Images -->
           <div
             class="hero-image-viewport anim-trigger"
             data-anim="scale-up"
@@ -183,17 +238,43 @@
 
             <!-- Coordinate info tag -->
             <div class="viewport-coordinate-tag">
-              <span class="tag-label">SYS_ID: SLD_PEENYA_01</span>
+              <span class="tag-label">SYS_ID: SLD_HEGGANAHALLI_01</span>
               <span class="tag-coords"
-                >Peenya 2nd Stage, Bengaluru - 560058</span
+                >Hegganahalli, Bengaluru - 560091</span
               >
             </div>
 
-            <img
-              src="images/WhatsApp Image 2025-09-24 at 13.16.32_faa76de1.jpg"
-              alt="SLD Engineering — CNC Machining Facility"
-              class="viewport-img"
-            />
+            <div
+              class="hero-desktop-slider"
+              id="heroDesktopSlider"
+              aria-label="SLD Engineering CNC Shop Floor Gallery"
+            >
+              <img
+                class="hero-desktop-slide active"
+                src="assets/images/shopfloor/cnc-workshop-aisle-800.webp"
+                srcset="
+                  assets/images/shopfloor/cnc-workshop-aisle-800.webp   800w,
+                  assets/images/shopfloor/cnc-workshop-aisle-1440.webp 1440w
+                "
+                sizes="(min-width: 1200px) 440px, 40vw"
+                width="1440"
+                height="1080"
+                alt="SLD Engineering CNC shop floor and workshop aisle"
+              />
+              <img
+                class="hero-desktop-slide"
+                src="assets/images/shopfloor/cnc-workshop-production-800.webp"
+                srcset="
+                  assets/images/shopfloor/cnc-workshop-production-800.webp   800w,
+                  assets/images/shopfloor/cnc-workshop-production-1440.webp 1440w
+                "
+                sizes="(min-width: 1200px) 440px, 40vw"
+                width="1440"
+                height="1080"
+                alt="SLD Engineering active CNC production shop floor"
+              />
+            </div>
+            <div class="hero-image-overlay"></div>
 
             <!-- Glowing hotspots -->
             <div
@@ -342,9 +423,20 @@
                 </div>
                 <!-- Viewport Image -->
                 <img
-                  src="images/about_facility.png"
-                  alt="SLD Engineering Manufacturing Facility"
+                  src="assets/images/shopfloor/facility-quality-office-corridor-800.webp"
+                  srcset="
+                    assets/images/shopfloor/facility-quality-office-corridor-800.webp   800w,
+                    assets/images/shopfloor/facility-quality-office-corridor-1440.webp 1440w
+                  "
+                  sizes="(max-width: 768px) 100vw, 480px"
+                  width="1440"
+                  height="1080"
+                  loading="lazy"
+                  alt="SLD Engineering Quality Control and Operations Corridor"
                   class="about-story-img"
+                  data-lightbox="assets/images/shopfloor/facility-quality-office-corridor-1440.webp"
+                  data-title="SLD Engineering Facility Corridor"
+                  data-caption="Dedicated glass-partitioned Quality Room and administrative offices adjoining the production floor."
                 />
               </div>
 
@@ -613,42 +705,7 @@
 
       <!-- ============ CAPABILITIES ============ -->
       <section id="capabilities" class="section capabilities-section">
-        <div class="parallax-bg" data-parallax="0.25">
-          <div
-            class="img-placeholder section-bg-placeholder"
-            data-label="Capabilities Section BG (1920×1200)"
-          >
-            <svg class="img-placeholder-icon" viewBox="0 0 48 48">
-              <rect
-                x="6"
-                y="10"
-                width="36"
-                height="28"
-                rx="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <circle
-                cx="18"
-                cy="22"
-                r="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <path
-                d="M6 34l10-10 8 8 6-6 12 12"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-                stroke-linecap="round"
-              />
-            </svg>
-            <span>Capabilities BG Image</span>
-          </div>
-        </div>
-        <div class="section-overlay overlay-light"></div>
+        <div class="tech-dot-grid"></div>
         <div class="container section-relative">
           <div class="section-header center">
             <span class="section-tag anim-trigger" data-anim="fade-down">
@@ -695,8 +752,11 @@
             >
               <div class="cap-img-bg">
                 <img
-                  src="images/oil_gas_components.jpg"
-                  alt="Oil & Gas Components"
+                  src="assets/images/capabilities/oil-gas-components.webp"
+                  width="800"
+                  height="446"
+                  loading="lazy"
+                  alt="Oil & Gas Precision Machined Components"
                   class="cap-img"
                 />
                 <div class="cap-img-overlay"></div>
@@ -742,8 +802,11 @@
             >
               <div class="cap-img-bg">
                 <img
-                  src="images/electronic_components.jpg"
-                  alt="Electronic Components"
+                  src="assets/images/capabilities/electronic-components.webp"
+                  width="800"
+                  height="446"
+                  loading="lazy"
+                  alt="Electronic Equipment CNC Components"
                   class="cap-img"
                 />
                 <div class="cap-img-overlay"></div>
@@ -800,8 +863,11 @@
             >
               <div class="cap-img-bg">
                 <img
-                  src="images/medical_equipments.jpg"
-                  alt="Medical Equipments"
+                  src="assets/images/capabilities/medical-equipments.webp"
+                  width="800"
+                  height="446"
+                  loading="lazy"
+                  alt="Medical Equipment Precision Components"
                   class="cap-img"
                 />
                 <div class="cap-img-overlay"></div>
@@ -862,8 +928,11 @@
             >
               <div class="cap-img-bg">
                 <img
-                  src="images/defence_components.jpg"
-                  alt="Defence Components"
+                  src="assets/images/capabilities/defence-components.webp"
+                  width="800"
+                  height="446"
+                  loading="lazy"
+                  alt="Defence Precision Components"
                   class="cap-img"
                 />
                 <div class="cap-img-overlay"></div>
@@ -919,8 +988,11 @@
             >
               <div class="cap-img-bg">
                 <img
-                  src="images/aerospace_components.jpg"
-                  alt="Aerospace Components"
+                  src="assets/images/capabilities/aerospace-components.webp"
+                  width="800"
+                  height="446"
+                  loading="lazy"
+                  alt="Aerospace Precision Components"
                   class="cap-img"
                 />
                 <div class="cap-img-overlay"></div>
@@ -968,8 +1040,11 @@
             >
               <div class="cap-img-bg">
                 <img
-                  src="images/precision_engineering.jpg"
-                  alt="Precision Engineering"
+                  src="assets/images/capabilities/precision-engineering.webp"
+                  width="800"
+                  height="446"
+                  loading="lazy"
+                  alt="Precision Engineering Capabilities"
                   class="cap-img"
                 />
                 <div class="cap-img-overlay"></div>
@@ -1018,42 +1093,7 @@
 
       <!-- ============ INFRASTRUCTURE ============ -->
       <section id="infrastructure" class="section infra-section">
-        <div class="parallax-bg" data-parallax="0.3">
-          <div
-            class="img-placeholder section-bg-placeholder"
-            data-label="Infrastructure Section BG (1920×1000)"
-          >
-            <svg class="img-placeholder-icon" viewBox="0 0 48 48">
-              <rect
-                x="6"
-                y="10"
-                width="36"
-                height="28"
-                rx="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <circle
-                cx="18"
-                cy="22"
-                r="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <path
-                d="M6 34l10-10 8 8 6-6 12 12"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-                stroke-linecap="round"
-              />
-            </svg>
-            <span>Infrastructure BG Image</span>
-          </div>
-        </div>
-        <div class="section-overlay overlay-white"></div>
+        <div class="tech-dot-grid"></div>
         <div class="container section-relative">
           <div class="section-header center">
             <span class="section-tag anim-trigger" data-anim="fade-down">
@@ -1067,31 +1107,44 @@
                   stroke-linejoin="round"
                 />
               </svg>
-              Machineries & Infrastructure
+              Our Manufacturing Infrastructure
             </span>
             <h2
               class="section-title anim-trigger"
               data-anim="fade-up"
               data-delay="100"
             >
-              Modern Facility. Advanced Machineries.
+              Inside Our Manufacturing Facility
             </h2>
             <p
               class="section-desc anim-trigger"
               data-anim="fade-up"
               data-delay="200"
             >
-              Equipped with advanced CNC machines and sophisticated sheet metal
-              tools to ensure top-quality components.
+              Equipped with multi-axis vertical machining centers, dedicated programming and deburring bays, and calibrated metrology instrumentation.
             </p>
           </div>
 
-          <!-- Infrastructure Gallery -->
+          <!-- Infrastructure Gallery (Actual SLD Photography) -->
           <div class="infra-gallery">
-            <div class="infra-img-large anim-trigger" data-anim="fade-right">
+            <div
+              class="infra-img-large anim-trigger"
+              data-anim="fade-right"
+              data-lightbox="assets/images/shopfloor/cnc-shopfloor-deburring-bay-1440.webp"
+              data-title="Main CNC Production Floor & Deburring Bay"
+              data-caption="SLD Engineering main workshop featuring marked 5S safety aisles, Cosmos CVM 800, STM VMCs, and deburring stations."
+            >
               <img
-                src="images/infra_factory.png"
-                alt="Main Manufacturing Floor"
+                src="assets/images/shopfloor/cnc-shopfloor-deburring-bay-800.webp"
+                srcset="
+                  assets/images/shopfloor/cnc-shopfloor-deburring-bay-800.webp   800w,
+                  assets/images/shopfloor/cnc-shopfloor-deburring-bay-1440.webp 1440w
+                "
+                sizes="(max-width: 768px) 100vw, 600px"
+                width="1440"
+                height="1080"
+                loading="lazy"
+                alt="SLD Engineering Main CNC Shop Floor and Deburring Bay"
                 class="viewport-img"
               />
             </div>
@@ -1099,10 +1152,21 @@
               class="infra-img-small anim-trigger"
               data-anim="fade-left"
               data-delay="100"
+              data-lightbox="assets/images/machinery/stm-vl850-vmc-1200.webp"
+              data-title="STM VL850 Vertical Machining Center (SLD VMC M/C 01)"
+              data-caption="Heavy-duty STM VL850 vertical machining center with tool trolley and quality staging station."
             >
               <img
-                src="images/infra_machinery.png"
-                alt="CNC Machining Center"
+                src="assets/images/machinery/stm-vl850-vmc-800.webp"
+                srcset="
+                  assets/images/machinery/stm-vl850-vmc-800.webp   800w,
+                  assets/images/machinery/stm-vl850-vmc-1200.webp 1200w
+                "
+                sizes="(max-width: 768px) 100vw, 320px"
+                width="1200"
+                height="900"
+                loading="lazy"
+                alt="STM VL850 Vertical Machining Center at SLD Engineering"
                 class="viewport-img"
               />
             </div>
@@ -1110,10 +1174,21 @@
               class="infra-img-small anim-trigger"
               data-anim="fade-left"
               data-delay="200"
+              data-lightbox="assets/images/quality/ultima-m700-height-master-granite-1200.webp"
+              data-title="Electronica Ultima M 700 on Grade 00 Granite Table"
+              data-caption="In-house precision metrology inspection setup with Electronica 2D Ultima M 700 Height Master."
             >
               <img
-                src="images/infra_production.png"
-                alt="Assembly & Inspection Line"
+                src="assets/images/quality/ultima-m700-height-master-granite-800.webp"
+                srcset="
+                  assets/images/quality/ultima-m700-height-master-granite-800.webp   800w,
+                  assets/images/quality/ultima-m700-height-master-granite-1200.webp 1200w
+                "
+                sizes="(max-width: 768px) 100vw, 320px"
+                width="1200"
+                height="1500"
+                loading="lazy"
+                alt="Electronica Ultima M 700 2D Height Master in SLD Quality Lab"
                 class="viewport-img"
               />
             </div>
@@ -1265,42 +1340,7 @@
 
       <!-- ============ WHY CHOOSE US ============ -->
       <section id="why-us" class="section why-section">
-        <div class="parallax-bg" data-parallax="0.2">
-          <div
-            class="img-placeholder section-bg-placeholder"
-            data-label="Why Us Section BG (1920×900)"
-          >
-            <svg class="img-placeholder-icon" viewBox="0 0 48 48">
-              <rect
-                x="6"
-                y="10"
-                width="36"
-                height="28"
-                rx="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <circle
-                cx="18"
-                cy="22"
-                r="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <path
-                d="M6 34l10-10 8 8 6-6 12 12"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-                stroke-linecap="round"
-              />
-            </svg>
-            <span>Why Us BG Image</span>
-          </div>
-        </div>
-        <div class="section-overlay overlay-light"></div>
+        <div class="tech-dot-grid"></div>
         <div class="container section-relative">
           <div class="why-layout">
             <div class="why-content">
@@ -1313,7 +1353,7 @@
                     fill="none"
                   />
                 </svg>
-                Why Choose SLD
+                Quality at Every Stage
               </span>
               <h2
                 class="section-title anim-trigger"
@@ -1338,10 +1378,21 @@
               class="why-image anim-trigger"
               data-anim="fade-left"
               data-delay="200"
+              data-lightbox="assets/images/quality/quality-inspection-lab-wide-1200.webp"
+              data-title="SLD Engineering Quality Inspection Lab"
+              data-caption="Temperature-controlled quality control room equipped with height master, granite inspection table, and calibrated bore and thread gauges."
             >
               <img
-                src="images/why_us_quality.png"
-                alt="Quality Control and Metrology Review"
+                src="assets/images/quality/quality-inspection-lab-wide-800.webp"
+                srcset="
+                  assets/images/quality/quality-inspection-lab-wide-800.webp   800w,
+                  assets/images/quality/quality-inspection-lab-wide-1200.webp 1200w
+                "
+                sizes="(max-width: 768px) 100vw, 540px"
+                width="1200"
+                height="1600"
+                loading="lazy"
+                alt="SLD Engineering Quality Control and Metrology Room"
                 class="viewport-img"
               />
             </div>
@@ -1451,39 +1502,13 @@
       <!-- ============ CTA ============ -->
       <section id="cta" class="section cta-section">
         <div class="parallax-bg" data-parallax="0.5">
-          <div
-            class="img-placeholder section-bg-placeholder"
-            data-label="CTA Background (1920×600)"
-          >
-            <svg class="img-placeholder-icon" viewBox="0 0 48 48">
-              <rect
-                x="6"
-                y="10"
-                width="36"
-                height="28"
-                rx="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <circle
-                cx="18"
-                cy="22"
-                r="4"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-              />
-              <path
-                d="M6 34l10-10 8 8 6-6 12 12"
-                stroke="currentColor"
-                stroke-width="2"
-                fill="none"
-                stroke-linecap="round"
-              />
-            </svg>
-            <span>CTA Background (1920×600)</span>
-          </div>
+          <img
+            src="assets/images/hero/hero-cnc-poster-1440.webp"
+            width="1440"
+            height="860"
+            loading="lazy"
+            alt="Precision CNC Milling with Coolant at SLD Engineering"
+          />
         </div>
         <div class="section-overlay overlay-dark"></div>
         <div class="container section-relative cta-container">
@@ -1561,164 +1586,195 @@
                   fill="none"
                 />
               </svg>
-              Components Snapshot
+              Components We Manufacture
             </span>
             <h2
               class="section-title anim-trigger"
               data-anim="fade-up"
               data-delay="100"
             >
-              Our Components Snapshot
+              Components We Manufacture
             </h2>
             <p
               class="section-desc anim-trigger"
               data-anim="fade-up"
               data-delay="200"
             >
-              High-precision components manufactured for Aerospace, Defense,
-              Medical, Automotive, and Oil & Gas.
+              Actual precision-machined aerospace, defence, and industrial
+              components manufactured at SLD Engineering, isolated in studio
+              presentation.
             </p>
           </div>
-          <div class="gallery-grid">
-            <!-- Gallery Item 1: Wide (Main Service Components Showcase) -->
+          <div class="component-catalog-grid">
             <div
-              class="gallery-item gallery-wide anim-trigger"
+              class="component-studio-card anim-trigger"
               data-anim="fade-up"
               data-delay="0"
+              tabindex="0"
+              data-lightbox="assets/images/components/processed/cnc-pocketed-rf-housing-14.webp"
+              data-transparent
+              data-title="Multi-Pocket CNC RF & Avionics Housing"
+              data-caption="Precision 3-axis VMC milled enclosure chassis featuring complex stepped pockets and perimeter tapped mounting holes."
             >
-              <div class="gallery-img-viewport">
-                <div class="viewport-corners">
-                  <span class="corner top-left"></span>
-                  <span class="corner top-right"></span>
-                  <span class="corner bottom-left"></span>
-                  <span class="corner bottom-right"></span>
-                </div>
+              <div class="component-studio-stage ratio-4-3">
                 <img
-                  src="images/service_components.png"
-                  alt="Aerospace & Defense Precision Assemblies"
-                  class="viewport-img"
+                  src="assets/images/components/processed/cnc-pocketed-rf-housing-14.webp"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  alt="Precision Multi-Pocket CNC Milled Avionics and RF Enclosure Housing"
                 />
-                <div class="gallery-caption">
-                  <h4>Aerospace & Defense Precision Components</h4>
-                  <p>
-                    Turnkey engineered components crafted for critical aerospace
-                    & defense applications.
-                  </p>
-                </div>
+              </div>
+              <div class="component-studio-meta">
+                <span class="component-cat-pill">Aerospace &amp; Electronics</span>
+                <h4>Multi-Pocket RF &amp; Avionics Chassis</h4>
+                <p>Precision pocket-milled housing with perimeter fastening pattern and tight internal channel tolerances.</p>
               </div>
             </div>
 
-            <!-- Gallery Item 2: Standard (CNC Turning) -->
             <div
-              class="gallery-item anim-trigger"
+              class="component-studio-card anim-trigger"
               data-anim="fade-up"
               data-delay="100"
+              tabindex="0"
+              data-lightbox="assets/images/components/processed/waffle-ribbed-avionics-cover-11.webp"
+              data-transparent
+              data-title="Waffle-Ribbed Structural Cover Plate"
+              data-caption="Lightweight pocket-milled T-profile structural cover plate with window cutouts and mounting bosses."
             >
-              <div class="gallery-img-viewport">
-                <div class="viewport-corners">
-                  <span class="corner top-left"></span>
-                  <span class="corner top-right"></span>
-                  <span class="corner bottom-left"></span>
-                  <span class="corner bottom-right"></span>
-                </div>
+              <div class="component-studio-stage ratio-4-3">
                 <img
-                  src="images/gallery_cnc_parts.png"
-                  alt="CNC Turned Cylindrical Components"
-                  class="viewport-img"
+                  src="assets/images/components/processed/waffle-ribbed-avionics-cover-11.webp"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  alt="CNC Machined Waffle-Ribbed Aluminum Cover Plate"
                 />
-                <div class="gallery-caption">
-                  <h4>CNC Turned Cylindrical Components</h4>
-                  <p>
-                    High-precision cylindrical components with tight tolerances
-                    and exceptional finish.
-                  </p>
-                </div>
+              </div>
+              <div class="component-studio-meta">
+                <span class="component-cat-pill">Structural Machining</span>
+                <h4>Waffle-Ribbed Avionics Cover</h4>
+                <p>Thin-wall weight-relieved aluminum cover machined on vertical machining centers.</p>
               </div>
             </div>
 
-            <!-- Gallery Item 3: Standard (Pressed Sheet Metal) -->
             <div
-              class="gallery-item anim-trigger"
+              class="component-studio-card anim-trigger"
               data-anim="fade-up"
               data-delay="200"
+              tabindex="0"
+              data-lightbox="assets/images/components/processed/slotted-collet-ring-08.webp"
+              data-transparent
+              data-title="12-Segment Radial Slotted Collet Ring"
+              data-caption="High-precision stainless steel radial-slotted ring featuring uniform circumferential grooves and chamfered inner bore."
             >
-              <div class="gallery-img-viewport">
-                <div class="viewport-corners">
-                  <span class="corner top-left"></span>
-                  <span class="corner top-right"></span>
-                  <span class="corner bottom-left"></span>
-                  <span class="corner bottom-right"></span>
-                </div>
+              <div class="component-studio-stage ratio-4-3">
                 <img
-                  src="images/gallery_pressed_parts.png"
-                  alt="Medical & Precision Devices"
-                  class="viewport-img"
+                  src="assets/images/components/processed/slotted-collet-ring-08.webp"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  alt="12-Segment Precision Slotted Stainless Steel Collet Ring"
                 />
-                <div class="gallery-caption">
-                  <h4>Medical & Precision Device Components</h4>
-                  <p>
-                    Custom precision parts engineered for demanding medical and
-                    electronic devices.
-                  </p>
-                </div>
+              </div>
+              <div class="component-studio-meta">
+                <span class="component-cat-pill">CNC Turning &amp; Slotting</span>
+                <h4>Radial Slotted Collet Ring</h4>
+                <p>Precision turned and radially indexed segmented stainless steel clamping ring.</p>
               </div>
             </div>
 
-            <!-- Gallery Item 4: Standard (Powder Coating) -->
             <div
-              class="gallery-item anim-trigger"
+              class="component-studio-card anim-trigger"
+              data-anim="fade-up"
+              data-delay="250"
+              tabindex="0"
+              data-lightbox="assets/images/components/processed/precision-cam-flange-01.webp"
+              data-transparent
+              data-title="Stepped Precision Cam Flange"
+              data-caption="CNC turned and pocket-milled notched circular flange with precision central bore and radial bolt pattern."
+            >
+              <div class="component-studio-stage ratio-4-3">
+                <img
+                  src="assets/images/components/processed/precision-cam-flange-01.webp"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  alt="Precision Stepped Circular Cam Flange with Mounting Holes"
+                />
+              </div>
+              <div class="component-studio-meta">
+                <span class="component-cat-pill">Industrial Engineering</span>
+                <h4>Stepped Precision Cam Flange</h4>
+                <p>Multi-operation turned and milled rotary plate with precision concentric bore.</p>
+              </div>
+            </div>
+
+            <div
+              class="component-studio-card anim-trigger"
               data-anim="fade-up"
               data-delay="300"
+              tabindex="0"
+              data-lightbox="assets/images/components/processed/cnc-window-bracket-front-04.webp"
+              data-transparent
+              data-title="Flanged CNC Milled Mounting Bracket"
+              data-caption="Heavy-duty precision milled aluminum structural mounting bracket with window pocket and dual flanged bolt ears."
             >
-              <div class="gallery-img-viewport">
-                <div class="viewport-corners">
-                  <span class="corner top-left"></span>
-                  <span class="corner top-right"></span>
-                  <span class="corner bottom-left"></span>
-                  <span class="corner bottom-right"></span>
-                </div>
+              <div class="component-studio-stage ratio-4-3">
                 <img
-                  src="images/gallery_coated_parts.png"
-                  alt="Special Process Treated Components"
-                  class="viewport-img"
+                  src="assets/images/components/processed/cnc-window-bracket-front-04.webp"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  alt="CNC Milled Structural Window Bracket Housing"
                 />
-                <div class="gallery-caption">
-                  <h4>Special Process Treated Components</h4>
-                  <p>
-                    Anodized, plated, and coated components delivering aesthetic
-                    and durable finishes.
-                  </p>
-                </div>
+              </div>
+              <div class="component-studio-meta">
+                <span class="component-cat-pill">Defence &amp; Mounting</span>
+                <h4>Flanged Window Bracket Housing</h4>
+                <p>Solid-billet structural mounting bracket with precision datum faces and cross-window.</p>
               </div>
             </div>
 
-            <!-- Gallery Item 5: Wide (Welded Assemblies) -->
             <div
-              class="gallery-item gallery-wide anim-trigger"
+              class="component-studio-card anim-trigger"
               data-anim="fade-up"
-              data-delay="400"
+              data-delay="350"
+              tabindex="0"
+              data-lightbox="assets/images/components/processed/precision-spur-gear-hub-17.webp"
+              data-transparent
+              data-title="Precision CNC Spur Gear Hub"
+              data-caption="Machined stainless steel precision gear hub with concentric bore and uniform external gear teeth."
             >
-              <div class="gallery-img-viewport">
-                <div class="viewport-corners">
-                  <span class="corner top-left"></span>
-                  <span class="corner top-right"></span>
-                  <span class="corner bottom-left"></span>
-                  <span class="corner bottom-right"></span>
-                </div>
+              <div class="component-studio-stage ratio-4-3">
                 <img
-                  src="images/gallery_welded_parts.png"
-                  alt="Turnkey Assembled Systems"
-                  class="viewport-img"
+                  src="assets/images/components/processed/precision-spur-gear-hub-17.webp"
+                  width="1000"
+                  height="1000"
+                  loading="lazy"
+                  alt="Precision Machined Spur Gear Hub"
                 />
-                <div class="gallery-caption">
-                  <h4>Turnkey Assembled Precision Sub-Systems</h4>
-                  <p>
-                    Integrated assemblies brought together flawlessly for
-                    superior end-product performance.
-                  </p>
-                </div>
+              </div>
+              <div class="component-studio-meta">
+                <span class="component-cat-pill">Power Transmission</span>
+                <h4>Precision CNC Spur Gear Hub</h4>
+                <p>Turned and indexed precision gear hub manufactured to tight runout specifications.</p>
               </div>
             </div>
+          </div>
+          <div style="text-align: center; margin-top: 36px">
+            <a href="services.html#components-catalogue" class="btn btn-primary">
+              Explore Full Components Catalogue
+              <svg class="btn-icon-arrow" viewBox="0 0 20 20" fill="none">
+                <path
+                  d="M4 10h12m0 0l-4-4m4 4l-4 4"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
@@ -1832,11 +1888,12 @@
                   />
                 </svg>
                 <a
-                  href="https://www.google.com/maps/place/SLD+ENGINEERING/@12.9956329,77.4816687,6463m/data=!3m1!1e3!4m6!3m5!1s0x3bae3de1b741c139:0xa373a575d87c4147!8m2!3d13.0040266!4d77.5026155!16s%2Fg%2F11wh_5rnpb?entry=ttu&g_ep=EgoyMDI2MDkyMi4wIKXMDSoASAFQAw%3D%3D"
+                  href="https://www.google.com/maps/place/SLD+ENGINEERING/@13.0040355,77.5000343,808m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bae3de1b741c139:0xa373a575d87c4147!8m2!3d13.0040303!4d77.5026092!16s%2Fg%2F11wh_5rnpb?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Sit no.5, 9A Cross, Balajinagar, Thigalarapalya Main Road,
-                  Peenya 2nd Stage, Bengaluru - 560058</a
+                  >SLD Engineering, Sy No. 75/13, Coconut Garden, Muneshwara Layout,
+                  15 &amp; 16, Hegganahalli Main Rd, Sanjeevini Nagar, Bengaluru,
+                  Karnataka 560091</a
                 >
               </li>
               <li>
