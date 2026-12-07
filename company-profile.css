@@ -1,0 +1,1456 @@
+/* ============================================================
+   SLD ENGINEERING — STANDALONE EDITORIAL COMPANY PROFILE & PRINT CSS
+   Zero interactive states, Swiss industrial brochure layout, A4 PDF ready
+   ============================================================ */
+
+:root {
+  --cp-blue: #20258F;
+  --cp-blue-dark: #151962;
+  --cp-green: #0A9F55;
+  --cp-white: #FFFFFF;
+  --cp-surface: #F5F7F8;
+  --cp-charcoal: #171A1F;
+  --cp-slate: #4A5260;
+  --cp-muted: #6C7585;
+  --cp-border: #E8EBEF;
+  --cp-border-strong: #D0D6DE;
+  --font-head: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --max-w: 1120px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--cp-white);
+  color: var(--cp-charcoal);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-head);
+  color: var(--cp-charcoal);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--cp-slate);
+}
+
+.cp-container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 36px;
+}
+
+.cp-section {
+  padding: 68px 0;
+  border-bottom: 1px solid var(--cp-border);
+  background: var(--cp-white);
+}
+
+.cp-section.alt-surface {
+  background: var(--cp-surface);
+}
+
+.cp-section-head {
+  margin-bottom: 34px;
+  max-width: 720px;
+}
+
+.cp-section-index {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.cp-num {
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--cp-green);
+  text-transform: uppercase;
+}
+
+.cp-rule-short {
+  width: 28px;
+  height: 2px;
+  background: var(--cp-blue);
+}
+
+.cp-kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cp-blue);
+}
+
+.cp-h2 {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: var(--cp-charcoal);
+  margin-bottom: 10px;
+}
+
+.cp-lead {
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--cp-slate);
+}
+
+/* ============================================================
+   SECTION 01 — COMPANY COVER
+   ============================================================ */
+.cp-cover {
+  padding: 44px 0 60px;
+  background: var(--cp-white);
+  border-bottom: 3px solid var(--cp-blue);
+}
+
+.cp-cover-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--cp-border);
+  margin-bottom: 42px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cp-brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cp-logo {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.cp-doc-meta {
+  text-align: right;
+  font-family: var(--font-head);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cp-muted);
+}
+
+.cp-doc-meta strong {
+  display: block;
+  color: var(--cp-blue);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.cp-cover-title-row {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+
+.cp-cover-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-head);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cp-green);
+  margin-bottom: 12px;
+}
+
+.cp-cover-label::before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: var(--cp-green);
+}
+
+.cp-cover-h1 {
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--cp-blue);
+  margin-bottom: 14px;
+}
+
+.cp-cover-tagline {
+  font-family: var(--font-head);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 600;
+  color: var(--cp-charcoal);
+  line-height: 1.3;
+}
+
+.cp-cover-aside {
+  border-left: 2px solid var(--cp-green);
+  padding-left: 22px;
+}
+
+.cp-cover-supporting {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--cp-charcoal);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.cp-cover-location {
+  font-family: var(--font-head);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cp-blue);
+}
+
+.cp-cover-media-grid {
+  display: grid;
+  grid-template-columns: 2.35fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.cp-cover-hero-frame {
+  border: 1px solid var(--cp-border);
+  overflow: hidden;
+  background: var(--cp-surface);
+  aspect-ratio: 16 / 10;
+}
+
+.cp-cover-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-cover-comp-panel {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.cp-cover-comp-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+.cp-cover-comp-stage img {
+  width: 100%;
+  max-height: 230px;
+  object-fit: contain;
+}
+
+.cp-caption-micro {
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cp-muted);
+  border-top: 1px solid var(--cp-border);
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+/* ============================================================
+   SECTION 02 — COMPANY OVERVIEW
+   ============================================================ */
+.cp-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.cp-overview-copy p {
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--cp-charcoal);
+}
+
+.cp-overview-photo {
+  border: 1px solid var(--cp-border);
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--cp-surface);
+}
+
+.cp-overview-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-vision-mission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-surface);
+}
+
+.cp-vm-box {
+  padding: 24px 28px;
+}
+
+.cp-vm-box + .cp-vm-box {
+  border-left: 1px solid var(--cp-border);
+}
+
+.cp-vm-label {
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cp-blue);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cp-vm-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: var(--cp-green);
+}
+
+.cp-vm-box p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--cp-slate);
+}
+
+/* ============================================================
+   SECTION 03 — MANUFACTURING CAPABILITIES
+   ============================================================ */
+.cp-cap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--cp-border);
+  border-left: 1px solid var(--cp-border);
+  background: var(--cp-white);
+}
+
+.cp-cap-item {
+  border-right: 1px solid var(--cp-border);
+  border-bottom: 1px solid var(--cp-border);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cp-cap-photo {
+  aspect-ratio: 4 / 3;
+  background: var(--cp-surface);
+  border: 1px solid var(--cp-border);
+  overflow: hidden;
+}
+
+.cp-cap-photo.is-studio {
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cp-cap-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-cap-photo.is-studio img {
+  object-fit: contain;
+}
+
+.cp-cap-code {
+  font-family: var(--font-head);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--cp-green);
+}
+
+.cp-cap-item h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--cp-charcoal);
+}
+
+.cp-cap-item p {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--cp-slate);
+}
+
+/* ============================================================
+   SECTION 04 — OUR INFRASTRUCTURE
+   ============================================================ */
+.cp-infra-bento {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.cp-infra-lead-photo {
+  border: 1px solid var(--cp-border);
+  overflow: hidden;
+  background: var(--cp-white);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cp-infra-lead-photo img {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-infra-stack {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+}
+
+.cp-infra-sub-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.cp-photo-card {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-photo-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.cp-photo-caption {
+  padding: 10px 14px;
+  font-family: var(--font-head);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--cp-charcoal);
+  border-top: 1px solid var(--cp-border);
+}
+
+.cp-photo-caption span {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.74rem;
+  font-weight: 400;
+  color: var(--cp-muted);
+  margin-top: 2px;
+}
+
+/* ============================================================
+   SECTION 05 — MACHINERY & TECHNOLOGY
+   ============================================================ */
+.cp-machine-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.cp-machine-card {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-machine-frame {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-bottom: 1px solid var(--cp-border);
+  background: var(--cp-surface);
+}
+
+.cp-machine-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-machine-body {
+  padding: 18px 20px;
+}
+
+.cp-machine-cat {
+  font-family: var(--font-head);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cp-blue);
+  margin-bottom: 4px;
+}
+
+.cp-machine-body h3 {
+  font-size: 1.08rem;
+  color: var(--cp-charcoal);
+  margin-bottom: 6px;
+}
+
+.cp-machine-body p {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--cp-slate);
+}
+
+.cp-turning-note {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border: 1px solid var(--cp-border);
+  border-left: 3px solid var(--cp-blue);
+  background: var(--cp-surface);
+  font-size: 0.84rem;
+  color: var(--cp-charcoal);
+}
+
+/* ============================================================
+   SECTION 06 — CAD & ENGINEERING
+   ============================================================ */
+.cp-cad-sequence {
+  display: grid;
+  grid-template-columns: 1fr 22px 1fr 22px 1fr 22px 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.cp-flow-stage {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  padding: 14px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-flow-num {
+  font-family: var(--font-head);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--cp-green);
+  margin-bottom: 8px;
+}
+
+.cp-flow-thumb {
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-surface);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.cp-flow-thumb.is-studio {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cp-flow-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-flow-thumb.is-studio img {
+  object-fit: contain;
+}
+
+.cp-flow-stage h3 {
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cp-blue);
+  margin-bottom: 4px;
+}
+
+.cp-flow-stage p {
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--cp-slate);
+}
+
+.cp-flow-arrow {
+  text-align: center;
+  font-family: var(--font-head);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--cp-green);
+}
+
+.cp-cad-disclaimer {
+  margin-top: 16px;
+  font-size: 0.76rem;
+  color: var(--cp-muted);
+}
+
+/* ============================================================
+   SECTION 07 — PRECISION COMPONENTS CATALOGUE
+   ============================================================ */
+.cp-wide-banner {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  margin-bottom: 22px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.cp-wide-banner-frame {
+  width: 100%;
+  aspect-ratio: 2.6 / 1;
+  overflow: hidden;
+  background: var(--cp-surface);
+}
+
+.cp-wide-banner-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cp-comp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.cp-comp-card {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-comp-stage {
+  aspect-ratio: 1 / 1;
+  background: var(--cp-surface);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--cp-border);
+}
+
+.cp-comp-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cp-comp-label {
+  padding: 12px 14px;
+}
+
+.cp-comp-label h4 {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--cp-charcoal);
+  margin-bottom: 2px;
+}
+
+.cp-comp-label span {
+  font-size: 0.74rem;
+  color: var(--cp-muted);
+}
+
+/* ============================================================
+   SECTION 08 — MATERIAL EXPERTISE
+   ============================================================ */
+.cp-materials-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.cp-material-groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.cp-material-group {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-surface);
+  padding: 18px 20px;
+}
+
+.cp-material-group h3 {
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cp-blue);
+  border-bottom: 1px solid var(--cp-border-strong);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.cp-material-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.cp-material-list li {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--cp-charcoal);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cp-material-list li::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: var(--cp-green);
+  flex-shrink: 0;
+}
+
+.cp-material-photo {
+  border: 1px solid var(--cp-border);
+  overflow: hidden;
+  background: var(--cp-surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-material-photo img {
+  width: 100%;
+  flex: 1;
+  min-height: 220px;
+  object-fit: cover;
+}
+
+/* ============================================================
+   SECTION 09 — QUALITY & INSPECTION
+   ============================================================ */
+.cp-quality-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.cp-quality-card {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+}
+
+.cp-quality-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 190px;
+  object-fit: cover;
+}
+
+.cp-quality-copy {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cp-quality-tag {
+  font-family: var(--font-head);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cp-green);
+  margin-bottom: 6px;
+}
+
+.cp-quality-copy h3 {
+  font-size: 1rem;
+  color: var(--cp-charcoal);
+  margin-bottom: 6px;
+}
+
+.cp-quality-copy p {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--cp-slate);
+}
+
+/* ============================================================
+   SECTION 10 — INDUSTRIES WE SERVE
+   ============================================================ */
+.cp-industries-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.cp-industry-card {
+  grid-column: span 2;
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-industry-card.is-wide-pair {
+  grid-column: span 3;
+}
+
+.cp-industry-card.is-featured {
+  grid-column: span 6;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  border-left: 4px solid var(--cp-blue);
+}
+
+.cp-industry-photo {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--cp-surface);
+}
+
+.cp-industry-card.is-featured .cp-industry-photo {
+  aspect-ratio: 16 / 9;
+}
+
+.cp-industry-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cp-industry-copy {
+  padding: 14px 16px;
+}
+
+.cp-industry-card.is-featured .cp-industry-copy {
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cp-industry-badge {
+  font-family: var(--font-head);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cp-green);
+  margin-bottom: 4px;
+}
+
+.cp-industry-copy h3 {
+  font-size: 1rem;
+  color: var(--cp-charcoal);
+  margin-bottom: 4px;
+}
+
+.cp-industry-card.is-featured h3 {
+  font-size: 1.4rem;
+  color: var(--cp-blue);
+  margin-bottom: 10px;
+}
+
+.cp-industry-copy p {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cp-slate);
+}
+
+.cp-industry-card.is-featured p {
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+/* ============================================================
+   SECTION 11 — CERTIFICATIONS & BUSINESS REGISTRATION
+   ============================================================ */
+.cp-cert-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.cp-cert-gallery {
+  display: grid;
+  gap: 16px;
+}
+
+.cp-cert-frame {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  padding: 18px;
+}
+
+.cp-cert-frame img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.cp-cert-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cp-iso-block {
+  border-left: 3px solid var(--cp-blue);
+  padding-left: 20px;
+}
+
+.cp-iso-block h3 {
+  font-size: 1.35rem;
+  color: var(--cp-blue);
+  margin-bottom: 6px;
+}
+
+.cp-iso-block p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.cp-zed-block {
+  border-left: 3px solid var(--cp-green);
+  padding-left: 20px;
+}
+
+.cp-zed-block h3 {
+  font-size: 1.35rem;
+  color: var(--cp-blue);
+  margin-bottom: 6px;
+}
+
+.cp-zed-motto {
+  font-family: var(--font-head);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--cp-green);
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+.cp-zed-block p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.cp-stat-reg-box {
+  border: 1px solid var(--cp-border-strong);
+  background: var(--cp-surface);
+  padding: 20px 22px;
+}
+
+.cp-stat-reg-label {
+  font-family: var(--font-head);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cp-muted);
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--cp-border-strong);
+  padding-bottom: 6px;
+}
+
+.cp-stat-rows {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.cp-stat-item span {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--cp-muted);
+}
+
+.cp-stat-item strong {
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  color: var(--cp-charcoal);
+}
+
+/* ============================================================
+   SECTION 12 — LOCATION & CONTACT (CLOSING)
+   ============================================================ */
+.cp-closing {
+  padding: 68px 0 48px;
+  background: var(--cp-surface);
+}
+
+.cp-closing-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid var(--cp-blue);
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cp-closing-head h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  color: var(--cp-blue);
+  font-weight: 800;
+}
+
+.cp-closing-sub {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--cp-charcoal);
+}
+
+.cp-closing-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.cp-map-box {
+  border: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.cp-map-svg-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: #F9FAFB;
+  overflow: hidden;
+}
+
+.cp-map-svg-wrap svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.cp-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--cp-border);
+  border-left: 1px solid var(--cp-border);
+  background: var(--cp-white);
+  margin-bottom: 36px;
+}
+
+.cp-contact-cell {
+  border-right: 1px solid var(--cp-border);
+  border-bottom: 1px solid var(--cp-border);
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cp-contact-cell.is-wide {
+  grid-column: span 2;
+}
+
+.cp-contact-ico {
+  width: 20px;
+  height: 20px;
+  color: var(--cp-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cp-contact-cell-label {
+  font-family: var(--font-head);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cp-muted);
+  margin-bottom: 3px;
+}
+
+.cp-contact-cell-val {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--cp-charcoal);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.cp-closing-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--cp-border-strong);
+  padding-top: 24px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.cp-closing-footer img {
+  height: 44px;
+  width: auto;
+}
+
+.cp-closing-note {
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  color: var(--cp-slate);
+  letter-spacing: 0.04em;
+}
+
+/* ============================================================
+   RESPONSIVE VIEWPORT LAYOUTS (DESKTOP -> TABLET -> MOBILE 320px)
+   ============================================================ */
+@media (max-width: 960px) {
+  .cp-container {
+    padding: 0 24px;
+  }
+  .cp-cover-title-row,
+  .cp-cover-media-grid,
+  .cp-overview-grid,
+  .cp-infra-bento,
+  .cp-materials-layout,
+  .cp-cert-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .cp-cap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cp-comp-grid,
+  .cp-industries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cp-industry-card {
+    grid-column: span 1;
+  }
+  .cp-industry-card.is-featured {
+    grid-column: span 2;
+    grid-template-columns: 1fr;
+  }
+  .cp-industry-card.is-tablet-wide {
+    grid-column: span 2;
+  }
+  .cp-cad-sequence {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .cp-flow-arrow {
+    transform: rotate(90deg);
+    line-height: 1;
+  }
+  .cp-quality-grid,
+  .cp-closing-media {
+    grid-template-columns: 1fr;
+  }
+  .cp-contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .cp-contact-cell.is-wide {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .cp-container {
+    padding: 0 18px;
+  }
+  .cp-section,
+  .cp-closing {
+    padding: 44px 0;
+  }
+  .cp-doc-meta {
+    text-align: left;
+  }
+  .cp-vision-mission,
+  .cp-cap-grid,
+  .cp-infra-sub-row,
+  .cp-machine-grid,
+  .cp-comp-grid,
+  .cp-material-groups,
+  .cp-quality-card,
+  .cp-industries-grid,
+  .cp-stat-rows,
+  .cp-contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .cp-vm-box + .cp-vm-box {
+    border-left: none;
+    border-top: 1px solid var(--cp-border);
+  }
+  .cp-industry-card.is-featured,
+  .cp-industry-card.is-wide-pair,
+  .cp-industry-card.is-tablet-wide,
+  .cp-industry-card,
+  .cp-contact-cell.is-wide {
+    grid-column: span 1;
+  }
+}
+
+/* ============================================================
+   A4 PORTRAIT PDF & PRINT OPTIMIZATION
+   ============================================================ */
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html {
+    font-size: 13px;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #171A1F !important;
+  }
+
+  .cp-container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .cp-section {
+    padding: 18pt 0;
+    background: #FFFFFF !important;
+  }
+
+  .cp-section.alt-surface {
+    background: #F5F7F8 !important;
+    padding: 18pt 12pt;
+  }
+
+  .cp-cover {
+    padding: 6pt 0 18pt;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .cp-cover-topbar {
+    margin-bottom: 22pt;
+    padding-bottom: 12pt;
+  }
+
+  .cp-cover-title-row {
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 20pt;
+    margin-bottom: 22pt;
+  }
+
+  .cp-cover-h1 {
+    font-size: 32pt;
+  }
+
+  .cp-cover-media-grid {
+    grid-template-columns: 2.2fr 1fr;
+    gap: 12pt;
+  }
+
+  h2, .cp-h2 {
+    font-size: 18pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cp-section-head {
+    margin-bottom: 14pt;
+    break-inside: avoid;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .cp-overview-grid {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 18pt;
+    margin-bottom: 16pt;
+    break-inside: avoid;
+  }
+
+  .cp-vision-mission {
+    grid-template-columns: 1fr 1fr;
+    break-inside: avoid;
+  }
+
+  .cp-cap-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cp-cap-item,
+  .cp-photo-card,
+  .cp-infra-lead-photo,
+  .cp-machine-card,
+  .cp-flow-stage,
+  .cp-comp-card,
+  .cp-material-group,
+  .cp-material-photo,
+  .cp-quality-card,
+  .cp-industry-card,
+  .cp-cert-frame,
+  .cp-stat-reg-box,
+  .cp-zed-block,
+  .cp-map-box,
+  .cp-contact-grid,
+  .cp-closing-footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cp-infra-bento {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 10pt;
+    margin-bottom: 10pt;
+    break-inside: avoid;
+  }
+
+  .cp-infra-sub-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 10pt;
+    break-inside: avoid;
+  }
+
+  .cp-machine-grid,
+  .cp-quality-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12pt;
+  }
+
+  .cp-cad-sequence {
+    grid-template-columns: 1fr 14px 1fr 14px 1fr 14px 1fr;
+    gap: 6pt;
+    break-inside: avoid;
+  }
+
+  .cp-comp-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10pt;
+  }
+
+  .cp-materials-layout {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 16pt;
+    break-inside: avoid;
+  }
+
+  .cp-material-groups {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8pt;
+  }
+
+  .cp-industries-grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10pt;
+  }
+
+  .cp-industry-card {
+    grid-column: span 2;
+  }
+
+  .cp-industry-card.is-wide-pair {
+    grid-column: span 3;
+  }
+
+  .cp-industry-card.is-featured {
+    grid-column: span 6;
+    grid-template-columns: 1.2fr 1fr;
+  }
+
+  .cp-cert-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 18pt;
+    break-inside: avoid;
+  }
+
+  .cp-closing {
+    padding: 18pt 12pt 10pt;
+    background: #F5F7F8 !important;
+  }
+
+  .cp-closing-media {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10pt;
+    margin-bottom: 14pt;
+    break-inside: avoid;
+  }
+
+  .cp-contact-grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 16pt;
+  }
+
+  .cp-contact-cell.is-wide {
+    grid-column: span 2;
+  }
+}
