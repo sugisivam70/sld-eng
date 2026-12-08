@@ -462,6 +462,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const prevBtn = modal.querySelector('.lightbox-prev');
         const nextBtn = modal.querySelector('.lightbox-next');
         let currentIndex = 0;
+        let focusBeforeOpen;
 
         const openAt = (idx) => {
             currentIndex = (idx + triggers.length) % triggers.length;
@@ -470,6 +471,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const title = el.getAttribute('data-title') || '';
             const desc = el.getAttribute('data-caption') || '';
             const isTransparent = el.hasAttribute('data-transparent');
+            const wasOpen = modal.classList.contains('open');
 
             imgEl.src = src;
             imgEl.alt = title || 'SLD Engineering Photograph';
@@ -478,12 +480,17 @@ document.addEventListener('DOMContentLoaded', () => {
             descEl.textContent = desc;
             modal.classList.add('open');
             document.body.style.overflow = 'hidden';
+            if (!wasOpen) {
+                focusBeforeOpen = el.tabIndex >= 0 ? el : document.activeElement;
+                closeBtn.focus();
+            }
         };
 
         const closeBox = () => {
             modal.classList.remove('open');
             document.body.style.overflow = '';
             imgEl.src = BLANK_PIXEL;
+            focusBeforeOpen?.focus({ preventScroll: true });
         };
 
         triggers.forEach((el, idx) => {
@@ -510,6 +517,13 @@ document.addEventListener('DOMContentLoaded', () => {
             if (e.key === 'Escape') closeBox();
             if (e.key === 'ArrowLeft') openAt(currentIndex - 1);
             if (e.key === 'ArrowRight') openAt(currentIndex + 1);
+            if (e.key === 'Tab' && e.shiftKey && document.activeElement === closeBtn) {
+                e.preventDefault();
+                nextBtn.focus();
+            } else if (e.key === 'Tab' && !e.shiftKey && document.activeElement === nextBtn) {
+                e.preventDefault();
+                closeBtn.focus();
+            }
         });
     }
 

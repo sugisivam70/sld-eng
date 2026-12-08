@@ -1258,12 +1258,36 @@ p {
 /* ============================================================
    A4 PORTRAIT PDF & PRINT OPTIMIZATION
    ============================================================ */
+.cp-gallery-link-band {
+  padding: 32px 24px;
+  background: var(--cp-surface);
+  text-align: center;
+}
+
+.cp-gallery-link-band a {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: var(--cp-blue);
+  color: var(--cp-white);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cp-gallery-link-band a:hover {
+  background: var(--cp-blue-dark);
+}
+
 @page {
   size: A4 portrait;
   margin: 12mm;
 }
 
 @media print {
+  .cp-gallery-link-band {
+    display: none;
+  }
+
   * {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;

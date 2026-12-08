@@ -1,0 +1,1232 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Gallery | SLD Engineering</title>
+    <meta
+      name="description"
+      content="View SLD Engineering's shop floor, CNC machinery, engineering processes, quality lab, precision components and certifications."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="images/sld-logo.png" />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div id="preloader">
+      <div class="loader">
+        <img
+          src="images/sld-logo.png"
+          alt="SLD Engineering"
+          class="loader-logo"
+        />
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">
+          <img
+            src="images/sld-logo.png"
+            alt="SLD Engineering"
+            class="logo-img"
+          />
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html" class="nav-link">Home</a>
+          <div class="nav-dropdown">
+            <a href="about.html" class="nav-link dropdown-toggle">About</a>
+            <div class="dropdown-menu">
+              <a href="about.html">Company Profile</a>
+              <a href="certifications.html">Certifications</a>
+              <a href="gallery.html" aria-current="page">Company Gallery</a>
+            </div>
+          </div>
+          <div class="nav-dropdown">
+            <a href="infrastructure.html" class="nav-link dropdown-toggle"
+              >Production</a
+            >
+            <div class="dropdown-menu">
+              <a href="infrastructure.html#infrastructure">Infrastructure</a>
+              <a href="infrastructure.html#machinery">Machinery</a>
+            </div>
+          </div>
+          <a href="services.html" class="nav-link">Services</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+        <a href="contact.html" class="nav-cta">Get a Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-inner">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">Company Profile</a>
+        <a href="certifications.html" class="mobile-link">Certifications</a>
+        <a href="gallery.html" class="mobile-link active" aria-current="page">Company Gallery</a>
+        <a href="infrastructure.html#infrastructure" class="mobile-link"
+          >Infrastructure</a
+        >
+        <a href="infrastructure.html#machinery" class="mobile-link"
+          >Machinery</a
+        >
+        <a href="services.html" class="mobile-link">Services</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+        <a href="contact.html" class="mobile-cta">Get a Quote</a>
+      </div>
+    </div>
+
+    <main>
+      <section class="company-gallery-hero" aria-labelledby="gallery-title">
+        <div class="container">
+          <h1 id="gallery-title">Company Gallery</h1>
+          <p>Explore our Bengaluru facility, from CNC machining and quality inspection to finished precision components.</p>
+        </div>
+      </section>
+
+      <div class="container">
+        <nav class="company-gallery-index" aria-label="Photo categories">
+          <a href="#facility">Shop Floor &amp; Facility</a>
+          <a href="#machines">Machinery</a>
+          <a href="#engineering">Engineering &amp; Processes</a>
+          <a href="#quality">Quality &amp; Inspection</a>
+          <a href="#components">Precision Components</a>
+          <a href="#certifications">Certifications</a>
+        </nav>
+
+        <section id="facility" class="company-gallery-group" aria-labelledby="facility-title">
+          <h2 id="facility-title" class="section-title">Shop Floor &amp; Facility</h2>
+          <div class="company-gallery-grid">
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/shopfloor/cnc-shopfloor-deburring-bay-1440.webp"
+              data-title="CNC shop floor and deburring bay"
+            >
+              <img src="assets/images/shopfloor/cnc-shopfloor-deburring-bay-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>CNC shop floor and deburring bay</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/shopfloor/cnc-workshop-aisle-1440.webp"
+              data-title="CNC workshop aisle"
+            >
+              <img src="assets/images/shopfloor/cnc-workshop-aisle-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>CNC workshop aisle</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/shopfloor/cnc-workshop-production-1440.webp"
+              data-title="CNC production workshop"
+            >
+              <img src="assets/images/shopfloor/cnc-workshop-production-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>CNC production workshop</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/shopfloor/facility-quality-office-corridor-1440.webp"
+              data-title="Quality room and office corridor"
+            >
+              <img src="assets/images/shopfloor/facility-quality-office-corridor-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Quality room and office corridor</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/shopfloor/sld-engineering-storefront-entrance-1440.webp"
+              data-title="SLD Engineering entrance"
+            >
+              <img src="assets/images/shopfloor/sld-engineering-storefront-entrance-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>SLD Engineering entrance</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/facility/sld-office-entrance-1200.webp"
+              data-title="Office entrance"
+            >
+              <img src="assets/images/facility/sld-office-entrance-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Office entrance</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/facility/operations-admin-office-1200.webp"
+              data-title="Operations and administration office"
+            >
+              <img src="assets/images/facility/operations-admin-office-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Operations and administration office</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/facility/executive-engineering-office-1200.webp"
+              data-title="Engineering office"
+            >
+              <img src="assets/images/facility/executive-engineering-office-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Engineering office</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/facility/management-operations-desk-1200.webp"
+              data-title="Management and operations desk"
+            >
+              <img src="assets/images/facility/management-operations-desk-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Management and operations desk</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Modern%20Office%20CCTV%20Workspace.png"
+              data-title="Office and CCTV workspace"
+            >
+              <img src="assets/images/gallery/office-cctv-workspace-640.webp"
+                width="640" height="360" alt="" loading="lazy" decoding="async" />
+              <span>Office and CCTV workspace</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="machines" class="company-gallery-group" aria-labelledby="machines-title">
+          <h2 id="machines-title" class="section-title">Machinery</h2>
+          <div class="company-gallery-grid">
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/machinery/stm-vl850-vmc-1200.webp"
+              data-title="STM VL850 vertical machining center"
+            >
+              <img src="assets/images/machinery/stm-vl850-vmc-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>STM VL850 vertical machining center</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/machinery/stm-vl610-vmc-1200.webp"
+              data-title="STM VL610 vertical machining center"
+            >
+              <img src="assets/images/machinery/stm-vl610-vmc-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>STM VL610 vertical machining center</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/machinery/cosmos-cvm-800-vmc-1200.webp"
+              data-title="COSMOS CVM 800 vertical machining center"
+            >
+              <img src="assets/images/machinery/cosmos-cvm-800-vmc-800.webp"
+                width="800" height="878" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>COSMOS CVM 800 vertical machining center</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/machine/Industrial%20CNC%20Turning%20Centre%20in%20Workshop.png"
+              data-title="LMW LX20T L5 CNC turning centre"
+            >
+              <img src="assets/images/gallery/lmw-lx20t-l5-640.webp"
+                width="640" height="480" alt="" loading="lazy" decoding="async" />
+              <span>LMW LX20T L5 CNC turning centre</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/CNC%20Operator%20at%20FANUC%20Control%20Panel.png"
+              data-title="Operator at a FANUC CNC control panel"
+            >
+              <img src="assets/images/gallery/fanuc-cnc-operator-640.webp"
+                width="640" height="360" alt="" loading="lazy" decoding="async" />
+              <span>Operator at a FANUC CNC control panel</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Operator%20Controls%20COSMOS%20CNC%20Machine.png"
+              data-title="Operator at a COSMOS CNC machine"
+            >
+              <img src="assets/images/gallery/cosmos-cnc-operator-640.webp"
+                width="640" height="360" alt="" loading="lazy" decoding="async" />
+              <span>Operator at a COSMOS CNC machine</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/machinery/air-compressor-dryer-system-1200.webp"
+              data-title="Air compressor and dryer system"
+            >
+              <img src="assets/images/machinery/air-compressor-dryer-system-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Air compressor and dryer system</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/machines/Tidy%20Industrial%20Utility%20Corner.png"
+              data-title="Workshop air supply and utility area"
+            >
+              <img src="assets/images/gallery/workshop-utility-area-640.webp"
+                width="480" height="640" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Workshop air supply and utility area</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="engineering" class="company-gallery-group" aria-labelledby="engineering-title">
+          <h2 id="engineering-title" class="section-title">Engineering &amp; Processes</h2>
+          <div class="company-gallery-grid">
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/cad/cad-cam-engineering-workstation-1200.webp"
+              data-title="CAD/CAM workstation"
+            >
+              <img src="assets/images/cad/cad-cam-engineering-workstation-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>CAD/CAM workstation</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Engineering%20Workstation%20with%20Flange%20CAD%20Drawing.png"
+              data-title="Flange design at a CAD workstation"
+            >
+              <img src="assets/images/gallery/flange-cad-workstation-640.webp"
+                width="640" height="360" alt="" loading="lazy" decoding="async" />
+              <span>Flange design at a CAD workstation</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/cad/programming-room-vmc-bay-1200.webp"
+              data-title="Programming room beside the VMC bay"
+            >
+              <img src="assets/images/cad/programming-room-vmc-bay-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Programming room beside the VMC bay</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/rapid-prototyping.webp"
+              data-title="Rapid prototyping workspace"
+            >
+              <img src="assets/images/capabilities/rapid-prototyping.webp"
+                width="800" height="447" alt="" loading="lazy" decoding="async" />
+              <span>Rapid prototyping workspace</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/hero/hero-cnc-poster-1440.webp"
+              data-title="CNC machining in progress"
+            >
+              <img src="assets/images/hero/hero-cnc-poster-800.webp"
+                width="800" height="478" alt="" loading="lazy" decoding="async" />
+              <span>CNC machining in progress</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/processes/cnc-tooling-holder-rack-1200.webp"
+              data-title="CNC tool holder rack"
+            >
+              <img src="assets/images/processes/cnc-tooling-holder-rack-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>CNC tool holder rack</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/processes/raw-material-storage-rack-1200.webp"
+              data-title="Raw material storage rack"
+            >
+              <img src="assets/images/processes/raw-material-storage-rack-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Raw material storage rack</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/processes/jigs-and-fixtures-station-1200.webp"
+              data-title="Jigs and fixtures station"
+            >
+              <img src="assets/images/processes/jigs-and-fixtures-station-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Jigs and fixtures station</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/processes/deburring-finishing-station-1200.webp"
+              data-title="Deburring and finishing station"
+            >
+              <img src="assets/images/processes/deburring-finishing-station-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Deburring and finishing station</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/processes/deburring-process-workbench-1200.webp"
+              data-title="Deburring workbench"
+            >
+              <img src="assets/images/processes/deburring-process-workbench-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Deburring workbench</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Precision%20Assembly%20Workspace.png"
+              data-title="Precision assembly workbench"
+            >
+              <img src="assets/images/gallery/precision-assembly-workbench-640.webp"
+                width="640" height="360" alt="" loading="lazy" decoding="async" />
+              <span>Precision assembly workbench</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Gemini_Generated_Image_suk5yhsuk5yhsuk5.png"
+              data-title="Blue fixture bar"
+              data-transparent
+            >
+              <img src="assets/images/gallery/blue-clamping-fixture-640.webp"
+                width="640" height="360" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Blue fixture bar</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="quality" class="company-gallery-group" aria-labelledby="quality-title">
+          <h2 id="quality-title" class="section-title">Quality &amp; Inspection</h2>
+          <div class="company-gallery-grid">
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/quality-control-room-entrance-1200.webp"
+              data-title="Quality control room entrance"
+            >
+              <img src="assets/images/quality/quality-control-room-entrance-800.webp"
+                width="800" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Quality control room entrance</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/quality-room-partition-view-1200.webp"
+              data-title="Quality room partition"
+            >
+              <img src="assets/images/quality/quality-room-partition-view-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Quality room partition</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/quality-inspection-lab-wide-1200.webp"
+              data-title="Quality inspection lab"
+            >
+              <img src="assets/images/quality/quality-inspection-lab-wide-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Quality inspection lab</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/metrology-lab-interior-desk-1200.webp"
+              data-title="Metrology lab workstations"
+            >
+              <img src="assets/images/quality/metrology-lab-interior-desk-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Metrology lab workstations</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Precision%20Inspection%20Lab%20Quality%20Control.png"
+              data-title="Inspection in the quality lab"
+            >
+              <img src="assets/images/gallery/quality-lab-inspection-640.webp"
+                width="480" height="640" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Inspection in the quality lab</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/quality-documentation-workstation-1200.webp"
+              data-title="Quality documentation workstation"
+            >
+              <img src="assets/images/quality/quality-documentation-workstation-800.webp"
+                width="800" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Quality documentation workstation</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/calibrated-inspection-gauges-rack-1200.webp"
+              data-title="Calibrated inspection gauges"
+            >
+              <img src="assets/images/quality/calibrated-inspection-gauges-rack-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Calibrated inspection gauges</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/quality-inspection-height-master-granite-1200.webp"
+              data-title="Height master on a granite surface plate"
+            >
+              <img src="assets/images/quality/quality-inspection-height-master-granite-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Height master on a granite surface plate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/ultima-m700-height-master-granite-1200.webp"
+              data-title="Ultima M700 height master"
+            >
+              <img src="assets/images/quality/ultima-m700-height-master-granite-800.webp"
+                width="800" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Ultima M700 height master</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Precision%20Inspection%20with%20Ultima%20M%20700.png"
+              data-title="Operator using the Ultima M700"
+            >
+              <img src="assets/images/gallery/operator-ultima-m700-640.webp"
+                width="480" height="640" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Operator using the Ultima M700</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/new-image%20add/Precision%20Measurement%20in%20the%20Quality%20Lab.png"
+              data-title="Precision measurement in the quality lab"
+            >
+              <img src="assets/images/gallery/precision-measurement-lab-640.webp"
+                width="480" height="640" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Precision measurement in the quality lab</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/vernier-digital-calipers-granite-1200.webp"
+              data-title="Vernier and digital calipers on granite"
+            >
+              <img src="assets/images/quality/vernier-digital-calipers-granite-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Vernier and digital calipers on granite</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/quality/sld-quality-policy-kpi-board-1200.webp"
+              data-title="Quality policy and KPI board"
+            >
+              <img src="assets/images/quality/sld-quality-policy-kpi-board-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Quality policy and KPI board</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="components" class="company-gallery-group" aria-labelledby="components-title">
+          <h2 id="components-title" class="section-title">Precision Components</h2>
+          <div class="company-gallery-grid">
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/aerospace-components.webp"
+              data-title="Aerospace components"
+            >
+              <img src="assets/images/capabilities/aerospace-components.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Aerospace components</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/automotive-components.webp"
+              data-title="Automotive components"
+            >
+              <img src="assets/images/capabilities/automotive-components.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Automotive components</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/medical-equipments.webp"
+              data-title="Medical equipment components"
+            >
+              <img src="assets/images/capabilities/medical-equipments.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Medical equipment components</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/electronic-components.webp"
+              data-title="Electronics components"
+            >
+              <img src="assets/images/capabilities/electronic-components.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Electronics components</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/oil-gas-components.webp"
+              data-title="Oil and gas components"
+            >
+              <img src="assets/images/capabilities/oil-gas-components.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Oil and gas components</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/precision-engineering.webp"
+              data-title="Precision-engineered component samples"
+            >
+              <img src="assets/images/capabilities/precision-engineering.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Precision-engineered component samples</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/capabilities/precision-components-banner.webp"
+              data-title="Machined parts on the production floor"
+            >
+              <img src="assets/images/capabilities/precision-components-banner.webp"
+                width="1560" height="600" alt="" loading="lazy" decoding="async" />
+              <span>Machined parts on the production floor</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/rotary-cam-flange.webp"
+              data-title="Rotary cam flange"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/rotary-cam-flange.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Rotary cam flange</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/multi-bore-cnc-housing.webp"
+              data-title="Multi-bore CNC housing"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/multi-bore-cnc-housing.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Multi-bore CNC housing</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/structural-u-mounting-bracket.webp"
+              data-title="Structural U-mounting bracket"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/structural-u-mounting-bracket.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Structural U-mounting bracket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/turned-flanged-bushing.webp"
+              data-title="Turned flanged bushing"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/turned-flanged-bushing.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Turned flanged bushing</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/slotted-indexing-tooth-wheel.webp"
+              data-title="Slotted indexing wheel"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/slotted-indexing-tooth-wheel.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Slotted indexing wheel</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/red-anodized-bearing-spacer.webp"
+              data-title="Red anodized bearing spacer"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/red-anodized-bearing-spacer.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Red anodized bearing spacer</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/flanged-spindle-shaft-mount.webp"
+              data-title="Flanged spindle shaft mount"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/flanged-spindle-shaft-mount.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Flanged spindle shaft mount</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/brass-threaded-hex-fitting.webp"
+              data-title="Brass threaded hex fitting"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/brass-threaded-hex-fitting.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Brass threaded hex fitting</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/bored-stainless-cylinder-sleeve.webp"
+              data-title="Bored stainless cylinder sleeve"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/bored-stainless-cylinder-sleeve.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Bored stainless cylinder sleeve</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/polished-stainless-boss-bracket.webp"
+              data-title="Polished stainless boss bracket"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/polished-stainless-boss-bracket.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Polished stainless boss bracket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/tapered-conical-locating-pin.webp"
+              data-title="Tapered conical locating pin"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/tapered-conical-locating-pin.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Tapered conical locating pin</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/stepped-cam-flange-plate.webp"
+              data-title="Stepped cam flange plate"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/stepped-cam-flange-plate.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Stepped cam flange plate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/serpentine-fluid-channel-plate.webp"
+              data-title="Serpentine fluid channel plate"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/serpentine-fluid-channel-plate.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Serpentine fluid channel plate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/cnc-machined-aero-propeller.webp"
+              data-title="CNC-machined propeller"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/cnc-machined-aero-propeller.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>CNC-machined propeller</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/red-anodized-retainer-ring.webp"
+              data-title="Red anodized retainer ring"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/red-anodized-retainer-ring.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Red anodized retainer ring</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/contoured-saddle-support-bracket.webp"
+              data-title="Contoured saddle support bracket"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/contoured-saddle-support-bracket.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Contoured saddle support bracket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/slotted-circular-cam-flange.webp"
+              data-title="Slotted circular cam flange"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/slotted-circular-cam-flange.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Slotted circular cam flange</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/dual-aperture-spectacle-flange.webp"
+              data-title="Dual-aperture spectacle flange"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/dual-aperture-spectacle-flange.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Dual-aperture spectacle flange</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/multi-port-aluminum-panel.webp"
+              data-title="Multi-port aluminum panel"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/multi-port-aluminum-panel.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Multi-port aluminum panel</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/multi-axis-cnc-manifold-housing.webp"
+              data-title="Multi-axis CNC manifold housing"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/multi-axis-cnc-manifold-housing.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Multi-axis CNC manifold housing</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/components/processed/red-anodized-enclosure-panel.webp"
+              data-title="Red anodized enclosure panel"
+              data-transparent
+            >
+              <img src="assets/images/components/processed/red-anodized-enclosure-panel.webp"
+                width="1000" height="1000" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Red anodized enclosure panel</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.48%20AM%20%281%29.jpeg"
+              data-title="Circular flange with mounting holes"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.48%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Circular flange with mounting holes</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.48%20AM%20%282%29.jpeg"
+              data-title="Two-hole machined bracket"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.48%20AM%20%282%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Two-hole machined bracket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.48%20AM.jpeg"
+              data-title="Circular flange, alternate view"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.48%20AM.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Circular flange, alternate view</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.49%20AM%20%281%29.jpeg"
+              data-title="Stepped mounting bracket"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.49%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Stepped mounting bracket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.49%20AM.jpeg"
+              data-title="Two-hole bracket, alternate view"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.49%20AM.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Two-hole bracket, alternate view</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM%20%281%29.jpeg"
+              data-title="Small brass block"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Small brass block</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM%20%282%29.jpeg"
+              data-title="Brass block, alternate view"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM%20%282%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Brass block, alternate view</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM%20%283%29.jpeg"
+              data-title="Segmented ring"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM%20%283%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Segmented ring</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM.jpeg"
+              data-title="Slotted metal bracket"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.50%20AM.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Slotted metal bracket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.51%20AM%20%281%29.jpeg"
+              data-title="Machined pins, rings and blocks"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.51%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined pins, rings and blocks</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.51%20AM%20%282%29.jpeg"
+              data-title="Component samples on a workbench"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.51%20AM%20%282%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Component samples on a workbench</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.52%20AM%20%281%29.jpeg"
+              data-title="Machined panels on a workbench"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.52%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined panels on a workbench</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.52%20AM%20%282%29.jpeg"
+              data-title="Machined pin samples"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.52%20AM%20%282%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined pin samples</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.52%20AM.jpeg"
+              data-title="Panels and pins on a workbench"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.52%20AM.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Panels and pins on a workbench</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.53%20AM%20%281%29.jpeg"
+              data-title="Rectangular machined plate"
+            >
+              <img src="assets/images/gallery/component-sample-15-640.webp"
+                width="480" height="640" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Rectangular machined plate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.53%20AM%20%282%29.jpeg"
+              data-title="Machined bracket and plate"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.53%20AM%20%282%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined bracket and plate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.53%20AM%20%283%29.jpeg"
+              data-title="Machined rectangular pocket"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.53%20AM%20%283%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined rectangular pocket</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.54%20AM%20%281%29.jpeg"
+              data-title="Rectangular pocket, alternate view"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.54%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Rectangular pocket, alternate view</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.54%20AM.jpeg"
+              data-title="Machined clamp blocks"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.54%20AM.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined clamp blocks</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.55%20AM%20%281%29.jpeg"
+              data-title="Large machined mounting plate"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.55%20AM%20%281%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Large machined mounting plate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.55%20AM%20%282%29.jpeg"
+              data-title="Metal plate with locating holes"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.55%20AM%20%282%29.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Metal plate with locating holes</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.55%20AM.jpeg"
+              data-title="Machined mounting plate, alternate view"
+            >
+              <img src="images/sld%20img/componets/WhatsApp%20Image%202026-12-07%20at%2011.58.55%20AM.jpeg"
+                width="960" height="1280" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>Machined mounting plate, alternate view</span>
+            </button>
+          </div>
+        </section>
+
+        <section id="certifications" class="company-gallery-group" aria-labelledby="certifications-title">
+          <h2 id="certifications-title" class="section-title">Certifications</h2>
+          <div class="company-gallery-grid">
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/certifications/sld-certifications-wall-1200.webp"
+              data-title="SLD Engineering certifications wall"
+            >
+              <img src="assets/images/certifications/sld-certifications-wall-800.webp"
+                width="800" height="600" alt="" loading="lazy" decoding="async" />
+              <span>SLD Engineering certifications wall</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/certifications/iso-9001-2015-certificate-1200.webp"
+              data-title="ISO 9001:2015 registration certificate"
+            >
+              <img src="assets/images/certifications/iso-9001-2015-certificate-800.webp"
+                width="800" height="1067" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>ISO 9001:2015 registration certificate</span>
+            </button>
+            <button
+              type="button"
+              class="company-gallery-card"
+              aria-haspopup="dialog"
+              data-lightbox="assets/images/certifications/msme-zed-bronze-certificate.webp"
+              data-title="MSME ZED Bronze certificate"
+            >
+              <img src="assets/images/certifications/msme-zed-bronze-certificate.webp"
+                width="1000" height="1292" alt="" loading="lazy" decoding="async" class="gallery-image-contain" />
+              <span>MSME ZED Bronze certificate</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer company-gallery-footer">
+      <div class="container">
+        <a href="index.html">SLD Engineering</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

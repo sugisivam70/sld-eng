@@ -1228,6 +1228,152 @@ h6 {
   }
 }
 
+/* ===== COMPANY GALLERY ===== */
+.gallery-link-band {
+  padding: 32px 24px;
+  background: var(--blue-50);
+  border-block: 1px solid var(--gray-200);
+  text-align: center;
+}
+
+.company-gallery-hero {
+  --gallery-hero-overlay: linear-gradient(90deg, var(--blue-900) 10%, rgba(10, 23, 56, 0.82) 55%, rgba(10, 23, 56, 0.24));
+  margin-top: 93px;
+  padding: clamp(64px, 7vw, 88px) 0;
+  background:
+    var(--gallery-hero-overlay),
+    var(--blue-900) url("assets/images/shopfloor/cnc-shopfloor-deburring-bay-1440.webp") center 52% / cover;
+}
+
+.company-gallery-hero h1 {
+  color: var(--white);
+  font-size: clamp(2.5rem, 6vw, 4.75rem);
+  letter-spacing: -0.05em;
+}
+
+.company-gallery-hero p {
+  max-width: 440px;
+  margin-top: 14px;
+  color: var(--blue-100);
+  font-size: 1.0625rem;
+}
+
+.company-gallery-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.company-gallery-index a {
+  padding: 7px 15px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-full);
+  color: var(--blue-800);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.company-gallery-index a:hover {
+  background: var(--blue-50);
+  border-color: var(--blue-200);
+}
+
+.company-gallery-group {
+  padding: 42px 0;
+  scroll-margin-top: 90px;
+}
+
+.company-gallery-group + .company-gallery-group {
+  border-top: 1px solid var(--gray-200);
+}
+
+.company-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.company-gallery-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  background: var(--white);
+  color: var(--blue-900);
+  font: inherit;
+  text-align: left;
+}
+
+.company-gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--gray-50);
+}
+
+.company-gallery-card img.gallery-image-contain {
+  object-fit: contain;
+}
+
+.company-gallery-card span {
+  padding: 10px 13px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.company-gallery-card:hover {
+  border-color: var(--blue-400);
+}
+
+.company-gallery-card:focus-visible,
+.company-gallery-index a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.company-gallery-footer {
+  padding: 28px 0;
+}
+
+.company-gallery-footer .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+}
+
+.company-gallery-footer a {
+  color: var(--white);
+}
+
+@media (max-width: 960px) {
+  .company-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .company-gallery-hero {
+    --gallery-hero-overlay: linear-gradient(90deg, rgba(10, 23, 56, 0.95), rgba(10, 23, 56, 0.66));
+    background-position: center, 62% center;
+  }
+
+  .company-gallery-group {
+    padding: 32px 0;
+  }
+
+  .company-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
 /* ===== ABOUT ===== */
 .about-section {
   background: var(--white);
@@ -6080,6 +6226,7 @@ html.lenis body {
 .sld-lightbox.open {
   opacity: 1;
   visibility: visible;
+  transition: opacity 0.25s ease;
 }
 
 .lightbox-stage {
