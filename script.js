@@ -527,4 +527,27 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // 10. LITE YOUTUBE FACILITY TOUR EMBED (CLICK-TO-PLAY)
+    document.querySelectorAll('.infra-video-frame[data-youtube-id]').forEach((frame) => {
+        const btn = frame.querySelector('.infra-video-poster-btn');
+        if (!btn) return;
+        btn.addEventListener('click', () => {
+            const vid = frame.getAttribute('data-youtube-id');
+            const title = frame.getAttribute('data-youtube-title') || 'SLD Engineering Facility Tour';
+            if (!vid) return;
+            if (window.location.protocol === 'file:') {
+                window.open(`https://www.youtube.com/watch?v=${vid}`, '_blank', 'noopener,noreferrer');
+                return;
+            }
+            const iframe = document.createElement('iframe');
+            iframe.src = `https://www.youtube.com/embed/${vid}?autoplay=1&rel=0`;
+            iframe.title = title;
+            iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+            iframe.allowFullscreen = true;
+            frame.innerHTML = '';
+            frame.appendChild(iframe);
+        });
+    });
+
 });
